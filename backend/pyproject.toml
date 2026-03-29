@@ -1,0 +1,22 @@
+[project]
+name = "backend"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.135.2",
+    "langchain>=1.2.13",
+    "langchain-groq>=1.1.2",
+    "langchain-community>=0.3.0",
+    "langgraph>=0.2.32",
+    "yfinance>=0.2.52",
+    "grandalf>=0.8",
+    "opensearch-py>=3.1.0",
+    "psycopg2-binary>=2.9.11",
+    "redis>=7.4.0",
+    "requests>=2.32.5",
+    "uvicorn>=0.42.0",
+    "fastembed>=0.3.0",
+    "redisvl>=0.3.0",
+]

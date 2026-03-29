@@ -1,0 +1,30 @@
+.env
+.env.*
+
+# Python
+__pycache__/
+*.py[oc]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.python-version
+
+# Packaging
+build/
+dist/
+wheels/
+*.egg-info/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Logs
+*.log
+
+.codex/
